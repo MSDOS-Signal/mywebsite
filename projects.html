@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>项目 - Signal_Xinhao</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="images/github-fill.png">
+</head>
+<body>
+    <canvas id="particles-bg"></canvas>
+    <nav>
+        <ul>
+            <li><a href="index.html">主页</a></li>
+            <li><a href="projects.html">我的项目</a></li>
+            <li><a href="minecraft.html">Minecraft</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="container">
+            <section class="projects">
+                <h2><i class="fas fa-code"></i> 我的项目</h2>
+                <p class="projects-intro">这里展示了我的一些重要项目，涵盖了聊天应用、Minecraft插件开发等多个领域的技术实践。</p>
+                
+                <div class="project-grid">
+                    <div class="project-card featured">
+                        <div class="project-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="project-badge">主要项目</div>
+                        <h3>炘聊 (XinhaoChat)</h3>
+                        <p>自制的聊天软件以及配套管理系统，支持直接加好友、私聊、群聊等功能。前端使用React，后端使用Node.js，管理系统使用Vue.js + Spring Boot。</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <div class="project-stats">
+                            <span class="stat"><i class="fas fa-star"></i> 4 stars</span>
+                            <span class="stat"><i class="fas fa-code-branch"></i> 0 forks</span>
+                        </div>
+                        <a href="https://github.com/MSDOS-Signal/XinhaoChat" class="project-link" target="_blank">查看项目 →</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">
+                            <i class="fas fa-cat"></i>
+                        </div>
+                        <h3>猫咪连弩炮插件</h3>
+                        <p>一个有趣的Minecraft Spigot插件，可以发射爆炸猫咪！适用于Minecraft 1.20.1版本，包含简单的命令系统和权限管理。</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">Spigot API</span>
+                            <span class="tech-tag">Minecraft</span>
+                            <span class="tech-tag">插件开发</span>
+                        </div>
+                        <div class="project-stats">
+                            <span class="stat"><i class="fas fa-star"></i> 0 stars</span>
+                            <span class="stat"><i class="fas fa-code-branch"></i> 0 forks</span>
+                        </div>
+                        <a href="https://github.com/MSDOS-Signal/mineplugin" class="project-link" target="_blank">查看项目 →</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">
+                            <i class="devicon-github-original"></i>
+                        </div>
+                        <h3>个人网站</h3>
+                        <p>一个展示我技能和项目的静态网站，使用 HTML, CSS 和 JavaScript 构建。具有炫酷的动态背景效果和现代化的UI设计。</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <a href="https://github.com/MSDOS-Signal" class="project-link" target="_blank">查看项目 →</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">
+                            <i class="devicon-docker-plain"></i>
+                        </div>
+                        <h3>Minecraft 服务器</h3>
+                        <p>一个和朋友们一起玩的 Minecraft 服务器，使用了自定义插件和 Mod。采用容器化部署，支持自动备份和监控。</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Linux</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <a href="https://papermc.io/downloads" class="project-link" target="_blank">了解更多 →</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">
+                            <i class="devicon-kubernetes-plain"></i>
+                        </div>
+                        <h3>DevOps 工具链</h3>
+                        <p>一个使用 Jenkins, Docker 和 Kubernetes 的持续集成/持续部署流水线。实现了自动化测试、构建和部署。</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Kubernetes</span>
+                            <span class="tech-tag">Jenkins</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                        <a href="https://kubernetes.io/zh-cn/docs/home/" class="project-link" target="_blank">了解详情 →</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">
+                            <i class="devicon-spring-plain"></i>
+                        </div>
+                        <h3>微服务架构</h3>
+                        <p>基于 Spring Boot 和 Spring Cloud 的微服务架构项目，包含服务注册、配置中心、网关等功能。</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">Spring Cloud</span>
+                            <span class="tech-tag">Java</span>
+                        </div>
+                        <a href="https://spring.io/projects/spring-boot" class="project-link" target="_blank">了解详情 →</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">
+                            <i class="devicon-vuejs-plain"></i>
+                        </div>
+                        <h3>前端框架技术</h3>
+                        <p>使用 Vue.js 和 Element UI 构建的管理后台系统，具有用户管理、权限控制、数据可视化等功能。</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Element UI</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <a href="https://cn.vuejs.org/" class="project-link" target="_blank">了解详情 →</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">
+                            <i class="devicon-linux-plain"></i>
+                        </div>
+                        <h3>Linux 发行版</h3>
+                        <p>一系列用于服务器自动化运维的 Shell 脚本，包括系统监控、日志分析、备份恢复等功能。</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Shell</span>
+                            <span class="tech-tag">Linux</span>
+                            <span class="tech-tag">监控</span>
+                        </div>
+                        <a href="https://cn.ubuntu.com/download" class="project-link" target="_blank">下载镜像 →</a>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>数据可视化平台</h3>
+                        <p>基于 ECharts 和 Vue.js 的数据可视化平台，支持多种图表类型和实时数据更新。</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">ECharts</span>
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">可视化</span>
+                        </div>
+                        <a href="https://echarts.apache.org/zh/index.html" class="project-link" target="_blank">了解详情 →</a>
+                    </div>
+                </div>
+                
+                <div class="project-stats">
+                    <h3><i class="fas fa-chart-bar"></i> 项目统计</h3>
+                    <div class="stats-overview">
+                        <div class="stat-overview-item">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">开源项目</div>
+                        </div>
+                        <div class="stat-overview-item">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">技术栈</div>
+                        </div>
+                        <div class="stat-overview-item">
+                            <div class="stat-number">10K+</div>
+                            <div class="stat-label">代码提交</div>
+                        </div>
+                        <div class="stat-overview-item">
+                            <div class="stat-number">4</div>
+                            <div class="stat-label">GitHub Stars</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>联系方式</h4>
+                <p><i class="fas fa-envelope"></i> Email: oadxh0806@126.com</p>
+                <p><i class="fab fa-qq"></i> QQ: 390258270</p>
+            </div>
+            <div class="footer-section">
+                <h4>技术栈</h4>
+                <p>DevOps | 云原生 | 全栈开发</p>
+                <p>Java | Vue.js | React | Docker</p>
+            </div>
+            <div class="footer-section">
+                <h4>开源精神</h4>
+                <p><i class="fas fa-heart"></i> 开源就是信息化的共产主义</p>
+                <p><i class="fas fa-star"></i> 热爱技术，追求卓越</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Signal_Xinhao. All Rights Reserved. | Made with <i class="fas fa-heart"></i> in China</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="particles.js"></script>
+</body>
+</html>
